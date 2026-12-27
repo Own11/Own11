@@ -1,7 +1,7 @@
 <h1 align="center">Hi, I'm Diyar 👋</h1>
 
 <p align="center">
-  <b>14 y.o. Founder @ Lumen Labs</b> · Astana, Kazakhstan 🇰🇿<br/>
+  <b>15 y.o. Founder @ Lumen Labs</b> · Astana, Kazakhstan 🇰🇿<br/>
   Building AI products that make people's work easier.
 </p>
 
