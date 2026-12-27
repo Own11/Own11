@@ -6,8 +6,8 @@
 </p>
 
 <p align="center">
-  <a href="https://lumenslabs.vercel.app"><img alt="Lumen Labs" src="https://img.shields.io/badge/Lumen%20Labs-lumenslabs.vercel.app-6E56CF?style=flat-square&logo=vercel&logoColor=white"></a>
-  <a href="mailto:diyardyusembaev@mail.ru"><img alt="Email" src="https://img.shields.io/badge/diyardyusembaev%40mail.ru-mail-informational?style=flat-square&logo=maildotru&logoColor=white"></a>
+  <a href="https://lumenlabs.cfd"><img alt="Lumen Labs" src="https://img.shields.io/badge/Lumen%20Labs-lumenslabs.vercel.app-6E56CF?style=flat-square&logo=vercel&logoColor=white"></a>
+  <a href="mailto:diyarown@lumenlabs.cfd"><img alt="Email" src="https://img.shields.io/badge/diyardyusembaev%40mail.ru-mail-informational?style=flat-square&logo=maildotru&logoColor=white"></a>
   <a href="https://t.me/diyardyus"><img alt="Telegram" src="https://img.shields.io/badge/Telegram-@diyardyus-26A5E4?style=flat-square&logo=telegram&logoColor=white"></a>
   <img alt="Profile views" src="https://komarev.com/ghpvc/?username=own11&style=flat-square&color=blueviolet">
   <a href="https://github.com/own11?tab=followers"><img alt="Followers" src="https://img.shields.io/github/followers/own11?style=flat-square&label=Followers&logo=github&color=181717"></a>
@@ -18,11 +18,11 @@
 ### About
 
 - 🚀 **Founder @ Lumen Labs** — building AI products that make work easier for people.
-- 🎓 **LabAI** — AI tool for teachers. Already live in **1 school**, in talks with **5 more**.
+- 🎓 **LabAI** — AI tool for teachers.
 - 🖥 **Alerta** — AI server monitoring & DevOps tool. **60+ people** on the waitlist.
 - 🧩 **Catalyse** — web service that builds a visual profile of a university from open data: campus photos, dorms, lecture halls, sports & student life — filtered, verified, categorized, and saved in history.
 - 🎯 **AimAI** — AI task manager that tracks not just *what* you didn't finish, but *why*, and helps you complete it next time.
-- 🎨 Ex **UI/UX Designer @ SanaCRM**.
+- 🎨 Ex **UI/UX Designer @ KernCRM**.
 
 ---
 
@@ -60,7 +60,7 @@ UI/UX · Figma
 
 | Project | Stack | What it does |
 |---|---|---|
-| [**LabAI**](https://labaidev.vercel.app) | Python · AI | AI tool for teachers. Live in 1 school, negotiating with 5 more. |
+| [**LabAI**](https://labai.cfd) | Python · AI | AI tool for teachers. Live in 1 school, negotiating with 5 more. |
 | [**Alerta**](https://alertaeye.vercel.app) | Python · AI · DevOps | AI server monitoring & DevOps tool. 60+ on waitlist. |
 | [**Catalyse**](https://catalys-vert.vercel.app) | Python · Web | Builds a visual profile of a university from open data. |
 | [**AimAI**](https://aimai-iota.vercel.app) | Python · AI | AI task manager that tracks *why* you didn't finish tasks. |
